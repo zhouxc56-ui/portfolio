@@ -50,7 +50,8 @@ h2{font-size:clamp(32px,3.25vw,62px)}
 .profile{padding:6vw 5vw;grid-template-columns:1fr .69fr}
 .profile h2{margin:16px 0 24px}
 .profile p:not(.tag),.story li p,dd,.contacts>p:not(.tag){color:var(--muted);font-size:clamp(16px,1.2vw,22px)}
-.profile p+p,.profile .textlink{margin-top:1em}
+.profile p+p,.profile-links{margin-top:1em}
+.profile-links{display:flex;flex-wrap:wrap;gap:4px 28px}
 .frame{display:block;position:relative;outline:2px solid #778bc1;outline-offset:5px;box-shadow:10px 12px #162959}
 .frame::after{content:"";position:absolute;inset:-9px;pointer-events:none;background:linear-gradient(var(--gold) 0 0) top left/25px 5px,linear-gradient(var(--gold) 0 0) top left/5px 25px,linear-gradient(var(--gold) 0 0) bottom right/25px 5px,linear-gradient(var(--gold) 0 0) bottom right/5px 25px;background-repeat:no-repeat}
 .frame:hover{transform:translateY(-3px);outline-color:var(--gold)}
