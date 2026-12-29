@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06102b">
+  <title>首页 · 周贤城 · 昆明理工大学</title>
+  <meta name="description" content="周贤城的个人网站，记录光电信息科学与工程的学习经历、智能小车和光电设计大赛作品。">
+  <link rel="icon" href="assets/img/prism.svg">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/scene.js" defer></script>
+</head>
+<body class="index">
+<div id="opening" hidden>
+    <div class="prism-scene" aria-hidden="true">
+      <svg viewBox="0 0 400 160" shape-rendering="crispEdges">
+        <defs><linearGradient id="glass" x2="1" y2="1"><stop stop-color="#53cdff"/><stop offset=".52" stop-color="#284dba"/><stop offset="1" stop-color="#0a163c"/></linearGradient></defs>
+        <path d="M200 15 264 131H136Z" fill="url(#glass)" stroke="#fff3cc" stroke-width="2.4"/>
+        <path d="M200 15 216 115 264 131M216 115 136 131" fill="none" stroke="#8adfff" stroke-width="1.5"/>
+        <path d="M169 89 200 29 181 82ZM146 124l64-10-26-10Z" fill="#c3faff" opacity=".5"/>
+        <path class="beam" d="M0 87 166 77 237 84" fill="none" stroke="#fffdeb" stroke-width="3" pathLength="1"/>
+        <g class="spectrum">
+          <path d="M237 82 400 42V54L237 84" fill="#ff6247"/>
+          <path d="M237 83 400 54V66L237 85" fill="#ffa629"/>
+          <path d="M237 84 400 66V78L237 86" fill="#fff277"/>
+          <path d="M237 85 400 78V90L237 87" fill="#77ef91"/>
+          <path d="M237 86 400 90V102L237 88" fill="#56e4ff"/>
+          <path d="M237 87 400 102V114L237 89" fill="#7193ff"/>
+          <path d="M237 88 400 114V126L237 90" fill="#ae85ff"/>
+        </g>
+      </svg>
+      <p>ZHOU XIANCHENG</p>
+    </div>
+    <button type="button">跳过开场　›</button>
+  </div>
+<a class="skip" href="#main">跳到正文</a>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="周贤城的首页"><img src="assets/img/prism.svg" width="46" height="28" alt="三棱镜分光"><svg viewBox="0 0 26 7" fill="currentColor" aria-hidden="true"><path d="M0 0h8v2H6v1H5v1H3v1h5v2H0V5h1V4h2V3h1V2H0zM9 0h3v2h2V0h3v2h-1v1h-1v1h1v1h1v2h-3V5h-2v2H9V5h1V4h1V3h-1V2H9zM19 0h6v1h1v1h-5v3h5v1h-1v1h-6V6h-1V1h1z"/></svg></a>
+    <nav aria-label="主导航"><a href="index.html" aria-current="page">首页</a><a href="about.html">学习经历</a><a href="projects.html">作品展示</a><a href="contact.html">联系方式</a></nav>
+    <button hidden type="button" id="motion" aria-label="暂停动效"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 3h4v14H4zm8 0h4v14h-4z"/></svg></button>
+  </div>
+</header>
+<main id="main">
+  <section class="scene lab">
+    <div class="laboratory" aria-hidden="true">
+      <div class="lamp"></div>
+      <svg class="trace" viewBox="0 0 1672 941" preserveAspectRatio="none">
+        <defs><clipPath id="scope"><path d="M747 447L830 437L835 503L750 518Z"/></clipPath></defs>
+        <g clip-path="url(#scope)">
+          <path d="M738 425H847V530H738Z" fill="#002d20"/>
+          <path d="M758 432v86m16-86v86m16-86v86m16-86v86m16-86v86M741 461l98-14m-98 32l98-14m-98 32l98-14m-98 32l98-14" stroke="#086438"/>
+          <g transform="matrix(1 -.15 .04 1 748 483)"><path class="pulse" stroke="#54ff86" stroke-width="3" fill="none" d="M-40 0h6l6-17 8 34 6-17H0h6l6-17 8 34 6-17H40h6l6-17 8 34 6-17H80h6l6-17 8 34 6-17H120h6l6-17 8 34 6-17h14"/></g>
+        </g>
+      </svg>
+    </div>
+    <div class="wrap">
+      <div class="intro">
+        <p class="tag" lang="en">Zhou Xiancheng</p>
+        <h1 class="name"><img src="assets/img/name.svg" width="75" height="24" alt="周贤城"></h1>
+        <p class="college">昆明理工大学<br>光电信息科学与工程</p>
+        <a class="cta" href="projects.html">查看作品 <i aria-hidden="true"></i></a>
+        <div class="extras">
+          <a href="#life"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M1 4h3v2h2v2h4V6h2V4h3v4h-2v2h-2v2H5v-2H3V8H1z"/></svg>关于我</a>
+          <button type="button" id="replay" hidden>重播开场</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap profile" id="life">
+    <div>
+      <p class="tag" lang="en">About me</p>
+      <h2>我的大学生活</h2>
+      <p>你好，我是周贤城。学光电时，我最感兴趣的是光落到传感器上以后，怎样变成电路能读懂的信号。</p>
+      <p>做智能小车时，我负责硬件开发与调试。看到板上的指示灯亮了，我接着想的是，怎样才能确认车轮也会按预期转动？</p>
+      <a class="textlink" href="about.html">了解我的学习经历 <i aria-hidden="true"></i></a>
+    </div>
+    <a class="frame photo" href="assets/img/portrait.webp" aria-label="打开生活合照原图"><img src="assets/img/portrait.webp" width="1147" height="1530" alt="周贤城与同行者在彩色帷幔前的生活合照"></a>
+  </section>
+</main>
+<footer><div class="wrap"><span>周贤城 · 昆明理工大学</span><a href="contact.html">联系我 <i aria-hidden="true"></i></a></div></footer>
+</body>
+</html>
