@@ -229,10 +229,11 @@ nav{margin-left:auto}
 .timeline{border:none;margin:26px 0 8px;padding:0}
 .timeline li{padding-left:68px;margin:0;padding-bottom:22px}
 .timeline li:not(:last-child)::after{content:"";position:absolute;left:21px;top:52px;bottom:5px;border-left:3px dashed #5c799f}
-.timeline li::before{left:0;top:1px;width:44px;height:44px;box-shadow:none;background:url(img/steps.svg) no-repeat 0 0/400% 100%}
-.timeline li:nth-child(2)::before{background-position:33.333% 0}
-.timeline li:nth-child(3)::before{background-position:66.667% 0}
-.timeline li:nth-child(4)::before{background-position:100% 0}
+.timeline li::before{left:0;top:1px;width:44px;height:44px;box-shadow:none;background:url(img/steps.svg) no-repeat 0 0/500% 100%}
+.timeline li:nth-child(2)::before{background-position:25% 0}
+.timeline li:nth-child(3)::before{background-position:50% 0}
+.timeline li:nth-child(4)::before{background-position:75% 0}
+.timeline li:nth-child(5)::before{background-position:100% 0}
 .timeline li:last-child{padding-bottom:6px}
 .timeline li:last-child::before{animation:bob 2s ease-in-out infinite alternate}
 .timeline h2{margin-bottom:5px;font-size:clamp(19px,1.5vw,30px)}
@@ -376,3 +377,22 @@ nav{margin-left:auto}
  .labs{padding-top:24px}
 }
 @media(max-width:355px){.lab-choice b,.lab-next i{display:none}.lab-next{margin-left:8px}}
+
+.portrait{width:min(100%,385px);justify-self:center}
+.portrait .photo{width:100%}
+.portrait figcaption{color:var(--muted);text-align:center;font-size:15px;line-height:1.6;margin-top:16px}
+.bench .featured{align-self:flex-start;font-size:clamp(18px,1.38vw,26px);gap:12px;margin-bottom:6px}
+.bench .featured:hover,.inline-lab:hover{color:var(--light)}
+.bench .featured i{transform:rotate(90deg)}
+.timeline li{padding-bottom:18px}
+.timeline h2{line-height:1.45}
+.lab-case pre{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:540px){
+ .timeline li{padding-bottom:24px}
+ .portrait figcaption{font-size:14px}
+ .bench .featured{font-size:17px}
+}
+
+.portrait figcaption{display:block}
+.lab-case>p code{white-space:nowrap}
+.timeline h2,.lab-case h4{text-wrap:balance}

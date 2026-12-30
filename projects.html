@@ -24,6 +24,7 @@
     <div class="wrap">
       <p class="tag" lang="en">Workbench</p>
       <h1>作品展示</h1>
+      <a class="featured textlink" href="#lab3">代表作 · 文具店满减小票 <i aria-hidden="true"></i></a>
       <div class="project-index" role="group" aria-label="项目目录">
     <a href="#cart"><b>01</b>智能小车 <i aria-hidden="true"></i></a>
     <a href="#contest"><b>02</b>智能瞄准枪具 <i aria-hidden="true"></i></a>
@@ -129,7 +130,7 @@ area = width * height</code></pre>
         </details>
       </article><article class="lab-case" id="lab3" aria-labelledby="title3">
         <h3 id="title3">文具店满减小票</h3>
-        <p>笔每支 2 元，本子每本 5 元。两次调用 subtotal 计算小计，再用 pay 计算一单满 20 元减 2 元后的实付金额。</p>
+        <p>笔每支 2 元，本子每本 5 元，整单满 20 元减 2 元。我用同一个 subtotal 函数算出两项小计，合并后调用一次 pay，再用下面两笔订单检查满减条件。</p>
         <div class="pairs"><figure>
             <figcaption><span>A</span> 2 支笔、3 本本子</figcaption>
             <a class="evidence" href="assets/img/labs/lab3-a.png" aria-label="查看文具店满减小票第 A 组运行原图"><img width="958" height="382" src="assets/img/labs/lab3-a.png" alt="文具店满减小票，输入2 支笔、3 本本子，原价 19 元 · 实付 19 元，2 × 2 + 5 × 3 = 19 元"></a>
@@ -139,12 +140,16 @@ area = width * height</code></pre>
             <a class="evidence" href="assets/img/labs/lab3-b.png" aria-label="查看文具店满减小票第 B 组运行原图"><img width="958" height="382" src="assets/img/labs/lab3-b.png" alt="文具店满减小票，输入5 支笔、2 本本子，原价 20 元 · 实付 18 元，2 × 5 + 5 × 2 = 20 元"></a>
             <strong>原价 20 元 · 实付 18 元</strong><p>2 × 5 + 5 × 2 = 20 元</p>
           </figure></div>
-        <h4>为什么原价多了 1 元，实付却少了 1 元？</h4>
-        <p>第一单没有达到满减门槛，pay 返回原价 19 元。第二单恰好满足 total &gt;= 20，扣掉 2 元后只付 18 元。如果误用大于号，第二单就会漏掉优惠。</p>
+        <h4>原价多一元，为什么反而少付一元？</h4>
+        <p>第一单未满 20 元，实付 19 元。第二单恰好满足 <code>total &gt;= 20</code>，减去 2 元后只付 18 元。两次运行都和手算一致。如果把条件写成 <code>total &gt; 20</code>，第二单就会多收 2 元。</p>
         <details><summary>关键代码与复核路径</summary>
-          <pre><code>if total &gt;= 20:
-    return total - 2
-return total</code></pre>
+          <pre><code>def subtotal(price, quantity):
+    return price * quantity
+
+def pay(total):
+    if total &gt;= 20:
+        return total - 2
+    return total</code></pre>
           <p>提交包中的源码 <code>experiments/lab3/lab3.py</code></p>
         </details>
       </article><article class="lab-case" id="lab4" aria-labelledby="title4">
